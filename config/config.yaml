@@ -1,0 +1,19 @@
+﻿# config.yaml
+  network:
+    mode: "master"           # "master" oder "slave"
+    port: 8080              # Port für Master-Server
+    host: "localhost"       # Host für Slave-Verbindung
+    timeout: 30             # Verbindungs-Timeout in Sekunden
+    reconnectInterval: 5    # Reconnect-Intervall für Slave
+
+  engine:
+    name: "Chess Network Bridge"
+    author: "Chess Bridge Developer"
+    debug: false
+
+  logging:
+    level: "info"           # debug, info, warn, error
+    file: "chess-bridge.log"
+    maxSize: 10             # MB
+    maxBackups: 3
+
